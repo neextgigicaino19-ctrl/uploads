@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090711">
+<title>INUZINHA BOT V4 | Aluguel</title>
+<style>
+:root{--bg:#090711;--panel:#151020;--pink:#ff4fa3;--purple:#a855f7;--text:#f8f3fb;--muted:#b8adc4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#35113c 0,transparent 32%),radial-gradient(circle at 0% 40%,#24113b 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+.wrap{max-width:980px;margin:auto;padding:22px 16px 50px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-weight:900;letter-spacing:1.5px;color:#fff}.badge{font-size:12px;border:1px solid #75417c;border-radius:30px;padding:8px 12px;color:#f6b5df}
+.hero{text-align:center;padding:62px 10px 38px}.logo{width:76px;height:76px;border-radius:24px;margin:0 auto 18px;display:grid;place-items:center;background:linear-gradient(135deg,var(--pink),var(--purple));font-size:38px;box-shadow:0 0 35px #d638a455}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.02;margin:0 0 14px}.gradient{background:linear-gradient(90deg,#ff70b8,#c084fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:610px;margin:0 auto 22px;line-height:1.6}.cta{display:inline-block;text-decoration:none;background:linear-gradient(90deg,var(--pink),var(--purple));color:white;font-weight:800;padding:14px 23px;border-radius:13px;box-shadow:0 8px 28px #bd36a344}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:10px 0 38px}.stat,.card{background:#151020dd;border:1px solid #392747;border-radius:18px;padding:18px}.stat{text-align:center}.stat b{font-size:25px;display:block}.stat span{font-size:12px;color:var(--muted)}
+h2{font-size:25px;margin:30px 0 8px}.sub{color:var(--muted);margin:0 0 18px;font-size:14px;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.feature{display:flex;gap:12px;align-items:flex-start;cursor:pointer;transition:.2s}.feature:hover{border-color:#a855f7;transform:translateY(-2px)}.feature input{accent-color:#e84baf;width:18px;height:18px;margin:3px 0 0}.feature strong{display:block;margin-bottom:5px}.feature small{color:var(--muted);line-height:1.4}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.plan{cursor:pointer}.plan input{accent-color:#e84baf}.plan strong{display:block;margin:8px 0}.plan small{color:var(--muted)}
+.summary{margin-top:18px}.summary ul{color:var(--muted);padding-left:20px;line-height:1.8}.field{width:100%;padding:14px;border-radius:11px;border:1px solid #493552;background:#0d0a14;color:white;margin:7px 0 14px;font-size:15px}.send{width:100%;border:0;cursor:pointer;font-size:16px;margin-top:10px}.note{text-align:center;color:#8e8299;font-size:12px;margin-top:25px}
+@media(max-width:650px){.stats{grid-template-columns:1fr 1fr 1fr}.grid{grid-template-columns:1fr}.plans{grid-template-columns:1fr}.hero{padding-top:45px}.stat{padding:14px 7px}.stat b{font-size:21px}}
+</style>
+</head>
+<body><main class="wrap">
+<header class="top"><div class="brand">🌸 INUZINHA BOT V4</div><div class="badge">ALUGUEL • DEMONSTRAÇÃO</div></header>
+<section class="hero"><div class="logo">🌸</div><h1>SEU GRUPO,<br><span class="gradient">EM OUTRO NÍVEL.</span></h1><p>Conheça o INUZINHA BOT V4: mais de 3.000 comandos, ferramentas para grupos, diversão, downloads e muito mais.</p><a class="cta" href="#selecionar">ESCOLHER FUNCIONALIDADES ↓</a></section>
+<section class="stats"><div class="stat"><b>3.000+</b><span>COMANDOS</span></div><div class="stat"><b>18</b><span>MENUS</span></div><div class="stat"><b>24/7</b><span>CONSULTE DISPONIBILIDADE</span></div></section>
+<section id="selecionar"><h2>Escolha o que deseja</h2><p class="sub">Marque as funcionalidades que mais chamaram sua atenção. Você pode selecionar várias.</p>
+<div class="grid" id="features">
+<label class="card feature"><input type="checkbox" value="Sistema de IA"><span><strong>🌸 Sistema de IA</strong><small>Converse e interaja com inteligência artificial.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Figurinhas com áudio"><span><strong>🎵 Figurinhas com áudio</strong><small>Criação de figurinhas com som.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Administração de grupos"><span><strong>👥 Administração de grupos</strong><small>Ferramentas para ajudar na moderação.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Comandos por figurinhas"><span><strong>🖼️ Comandos por figurinhas</strong><small>Execute comandos usando figurinhas.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Downloads de links"><span><strong>📥 Downloads de links</strong><small>Recursos para baixar mídias por links.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Fliperama Android"><span><strong>🎮 Fliperama Android</strong><small>Entretenimento e jogos no Android.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Brincadeiras e jogos"><span><strong>🎲 Brincadeiras e jogos</strong><small>Comandos divertidos para interagir.</small></span></label>
+<label class="card feature"><input type="checkbox" value="RPG completo"><span><strong>⚔️ RPG completo</strong><small>Sistema de aventura e progressão.</small></span></label>
+<label class="card feature"><input type="checkbox" value="Músicas, vídeos e fotos"><span><strong>🎧 Músicas, vídeos e fotos</strong><small>Ferramentas de mídia e pesquisa.</small></span></label>
+<label class="card feature"><input type="checkbox" value="18 menus completos"><span><strong>📋 18 menus completos</strong><small>Menus organizados por categorias.</small></span></label>
+</div></section>
+<section><h2>Como pretende alugar?</h2><p class="sub">Escolha uma opção para incluir no pedido. Os valores são confirmados pelo WhatsApp.</p>
+<div class="plans">
+<label class="card plan"><input type="radio" name="plano" value="Teste de 24 horas"><strong>🆓 Teste</strong><small>24 horas</small></label>
+<label class="card plan"><input type="radio" name="plano" value="Aluguel mensal"><strong>📅 Mensal</strong><small>Consulte os valores</small></label>
+<label class="card plan"><input type="radio" name="plano" value="Quero conhecer os planos" checked><strong>💬 Quero informações</strong><small>Conhecer opções e preços</small></label>
+</div></section>
+<section class="card summary"><h2>Enviar pedido</h2><p class="sub">Preencha seu nome (opcional) e envie sua seleção diretamente pelo WhatsApp.</p>
+<input class="field" id="nome" placeholder="Seu nome (opcional)" maxlength="50">
+<button class="cta send" onclick="enviar()">📲 CONTINUAR PELO WHATSAPP</button>
+</section><p class="note">INUZINHA BOT V4 • Página demonstrativa de apresentação e aluguel</p>
+</main>
+<script>
+function enviar(){
+ const numero='5566996237053';
+ const nome=document.getElementById('nome').value.trim();
+ const itens=[...document.querySelectorAll('#features input:checked')].map(x=>x.value);
+ const plano=document.querySelector('input[name="plano"]:checked')?.value||'Quero conhecer os planos';
+ let msg='Olá! Quero informações sobre o aluguel do INUZINHA BOT V4 de 3000 comandos.\\n\\n';
+ if(nome) msg+='Meu nome: '+nome+'\\n';
+ msg+='Plano/interesse: '+plano+'\\n\\n';
+ msg+='Funcionalidades que me interessaram:\\n'+(itens.length?itens.map(x=>'• '+x).join('\\n'):'Ainda não selecionei funcionalidades')+'\\n\\nMe passe as informações para começar!';
+ window.open('https://wa.me/'+numero+'?text='+encodeURIComponent(msg),'_blank');
+}
+</script></body></html>
